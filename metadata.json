@@ -1,0 +1,9 @@
+{
+  "name": "SnapSet",
+  "description": "A native Android camera app that captures photos and videos, allowing users to quickly organize them into folders using Storage Access Framework.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
